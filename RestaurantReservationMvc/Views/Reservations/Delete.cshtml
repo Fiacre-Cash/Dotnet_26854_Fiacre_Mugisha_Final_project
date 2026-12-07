@@ -1,0 +1,11 @@
+@model Reservation
+@{
+	ViewData["Title"] = "Delete reservation";
+}
+<h1>Delete reservation</h1>
+<div class="alert alert-warning">Are you sure you want to delete reservation <strong>@Model.RefNumber</strong> for @Model.FullName?</div>
+<form asp-action="Delete" method="post">
+	<input type="hidden" asp-for="Id" />
+	<button type="submit" class="btn btn-danger">Delete reservation</button>
+	<a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+</form>

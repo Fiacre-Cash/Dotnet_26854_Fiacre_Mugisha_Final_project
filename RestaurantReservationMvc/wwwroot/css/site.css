@@ -1,0 +1,146 @@
+Ctrl + F5 {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background: #f7f8fa;
+  color: #172033;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app-navbar {
+  background: #101c2c;
+  min-height: 64px;
+}
+
+.navbar-brand {
+  color: #ffffff !important;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.navbar-nav .nav-link {
+  color: #e8edf5 !important;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+  color: #e7b45b !important;
+}
+
+.hero-section {
+  position: relative;
+  overflow: hidden;
+  padding: 4.5rem 4rem;
+  color: #ffffff;
+  border-radius: 1.25rem;
+  background-image: linear-gradient(90deg, rgba(8, 18, 30, 0.9), rgba(8, 18, 30, 0.52)), url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1800&q=85");
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 1rem 2.5rem rgba(16, 28, 44, 0.18);
+}
+
+.hero-kicker {
+  color: #e7b45b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+
+.hero-section h1 {
+  max-width: 650px;
+  margin: 1rem 0;
+  line-height: 1.08;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.25);
+}
+
+.hero-section .lead {
+  max-width: 560px;
+  color: #d7e1eb;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.btn-accent {
+  color: #172033;
+  background: #e7b45b;
+  border-color: #e7b45b;
+  font-weight: 700;
+}
+
+.btn-accent:hover {
+  color: #172033;
+  background: #f0c879;
+  border-color: #f0c879;
+}
+
+.feature-card {
+  height: 100%;
+  padding: 1.75rem;
+  background: #ffffff;
+  border: 1px solid #e8ebef;
+  border-radius: 0.9rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(16, 28, 44, 0.06);
+}
+
+.feature-number {
+  color: #c28a2c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.feature-card h2 {
+  margin-top: 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.feature-card p {
+  margin-bottom: 0;
+  color: #667085;
+  line-height: 1.65;
+}
+
+@media (max-width: 767.98px) {
+  .hero-section {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
